@@ -7,6 +7,11 @@
 <p align="center">
   <b>中文</b> · <a href="#english">English</a>
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.4.0-92400e?style=flat&labelColor=454545" alt="版本: v0.4.0"> <img src="https://img.shields.io/badge/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83-Node.js%20%C2%B7%20%E9%9B%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E4%BE%9D%E8%B5%96-92400e?style=flat&labelColor=454545" alt="运行环境: Node.js · 零第三方依赖"> <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%20Agent-32%20%E7%A7%8D%20harness-92400e?style=flat&labelColor=454545" alt="支持 Agent: 32 种 harness">
+  <br>
+  <img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%B9%B3%E5%8F%B0-macOS-92400e?style=flat&labelColor=454545" alt="实测平台: macOS"> <img src="https://img.shields.io/badge/%E6%9C%BA%E5%88%B6-%E5%8E%9F%E7%94%9F%E9%85%8D%E7%BD%AE%E5%86%99%E5%85%A5%20%C2%B7%20%E5%8F%AF%E4%B8%80%E9%94%AE%E6%92%A4%E9%99%A4-92400e?style=flat&labelColor=454545" alt="机制: 原生配置写入 · 可一键撤除"> <a href="https://github.com/Haoo-7/agent-recap/blob/main/LICENSE"><img src="https://img.shields.io/badge/MIT-92400e?style=flat" alt="MIT"></a>
+</p>
 
 ## 有什么用
 
@@ -131,6 +136,12 @@ node scripts/recap.mjs status       # 查看本机覆盖情况
 
 <p align="center">
   <img src="./assets/readme/hero-en.svg" width="100%" alt="agent-recap: for anyone running several AI coding agents on one machine, every reply ends with two fixed lines — a 🏁 recap line saying what the turn did, and a ➡️ Next line saying what comes next, preceded by a --- divider. 32 harness targets, each written through its own native mechanism: OpenCode, Claude Code, Codex, Gemini CLI, Grok, Kimi Code, dsh, pi, Command Code, Qoder CLI, WorkBuddy, Cursor CLI, Antigravity, Hermes, misaka, Cline, GitHub Copilot CLI, Qwen Code, Crush, Amp, Zed, Devin, Goose, Windsurf, Roo Code, Kiro CLI, Trae, Kilo Code, Continue, ZCode and CodeBuddy, plus the AGENTS.md convention fallback. One command, no third-party dependencies.">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-v0.4.0-92400e?style=flat&labelColor=454545" alt="Version: v0.4.0"> <img src="https://img.shields.io/badge/Runtime-Node.js%20%C2%B7%20Zero%20dependencies-92400e?style=flat&labelColor=454545" alt="Runtime: Node.js · Zero dependencies"> <img src="https://img.shields.io/badge/Agents-32%20harnesses-92400e?style=flat&labelColor=454545" alt="Agents: 32 harnesses">
+  <br>
+  <img src="https://img.shields.io/badge/Tested%20on-macOS-92400e?style=flat&labelColor=454545" alt="Tested on: macOS"> <img src="https://img.shields.io/badge/Mechanism-Native%20config%20%C2%B7%20Clean%20uninstall-92400e?style=flat&labelColor=454545" alt="Mechanism: Native config · Clean uninstall"> <a href="https://github.com/Haoo-7/agent-recap/blob/main/LICENSE"><img src="https://img.shields.io/badge/MIT-92400e?style=flat" alt="MIT"></a>
 </p>
 
 > Chinese is the primary language of this document; the sections above are the reference version.
